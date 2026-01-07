@@ -1,5 +1,5 @@
 <?php
-require_once get_stylesheet_directory() . '/inc/post-type-trabajos.php';
+require_once get_stylesheet_directory() . '/inc/post-type-solutions.php';
 
 function bf_enqueue_child_scripts() {
 	wp_enqueue_script(

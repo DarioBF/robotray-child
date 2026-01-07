@@ -26,13 +26,30 @@
 .robotray-logo {
 	max-width: 200px;
 }
+.wp-block-navigation .wp-block-page-list, 
+.wp-block-navigation__container, 
+.wp-block-navigation__responsive-close, 
+.wp-block-navigation__responsive-container, 
+.wp-block-navigation__responsive-container-content, 
+.wp-block-navigation__responsive-dialog {
+  gap: 0px;
+}
+
 .robotray-nav ul li a{
 	padding: 1.3rem 1rem;
 }
 
+.robotray-nav ul li:first-child{
+	border-left: 1px solid #ebebeb;
+}
 
 .robotray-nav ul li:last-child{
 	background-color: #F6C212;
+}
+
+.robotray-nav ul li:last-child a:hover{
+	background-color: #231F20;
+	color: #FFF;
 }
 
 /*-----/Header-------*/
@@ -40,12 +57,12 @@
 /*-----Home-----*/
 
 .robotray-home-B1-texto h1{ 
- font-size: 4.3rem;
+ 	font-size: 4rem;
 
 }
 
  .robotray-home-B1-texto p{ 
-width: 60%;
+	width: 60%;
 }
 
 
