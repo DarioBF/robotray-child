@@ -1,0 +1,20 @@
+{
+  "name": "robotray/solutions-categories",
+  "title": "Solutions Categories",
+  "description": "Show Solutions categories",
+  "category": "common",
+  "icon": "format-gallery",
+  "keywords": [
+    "solutions",
+    "CPT",
+    "categories"
+  ],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "template.php"
+  },
+  "supports": {
+    "anchor": true,
+    "align": true
+  }
+}
