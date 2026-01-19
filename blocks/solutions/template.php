@@ -42,6 +42,8 @@ if ( ! empty( $taxonomies ) ) {
 					'taxonomy'  => 'category_solutions',
 					'term'      => $category->slug,
 					'nopaging'  => true, // to show all posts in this taxonomy, could also use 'numberposts' => -1 instead
+					'orderby'   => 'date',
+					'order'     => 'ASC',
 				)
 			);
 
